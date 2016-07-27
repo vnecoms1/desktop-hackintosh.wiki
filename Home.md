@@ -10,3 +10,11 @@
     2x 4GB Gskill Sniper bus 1600 DDR3
     Intel GigaLAN I217V
 
+# Working
+* Speed Step
+* Sleep, Shutdown
+* USB 3.0 Full speed
+* QE/CI with full 4096MB Vram
+* AHCI Enabled
+* Sound ALC1150 Working (Tested on optical line with Logitech Z906)
+
